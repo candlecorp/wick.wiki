@@ -4,14 +4,14 @@ Every week we get together to talk WebAssembly, go over public RFCs, demo projec
 
 ## Next Agenda
 
-- Intro topic: How to deal with public speaking
+- Intro topic
 - Introductions
 - Community News
   - [Vercel showing off PHP in wasm](https://edge-php.vercel.app)
   - [CFP For Cloud Native Wasm Day closed](https://events.linuxfoundation.org/cloud-native-wasm-day-north-america/program/cfp/)
   - [Wasm4 Game Jam starts Aug 12](https://itch.io/jam/wasm4-v2)
   - [Wasmer post on universal executables](https://wasmer.io/posts/wasm-as-universal-binary-format-part-1-native-executables)
-- Candle
+- Team updates
   - wasmflow r9 released with `wafl` 0.7.0 and `wafl query`
 - Demos
   - `wafl query`
