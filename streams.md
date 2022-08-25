@@ -13,8 +13,9 @@ Every other week we get together to talk WebAssembly, go over public RFCs, demo 
 - Highlight
   - Yielding executor crate
 - Team updates
-  - Channels & CLI Channel
+  - Wasmflow update: Channels & CLI Channel
   - Apex update
+  - waPC update
 - Wrap-up
 
 ## Previous streams
