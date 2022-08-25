@@ -9,12 +9,12 @@ Every other week we get together to talk WebAssembly, go over public RFCs, demo 
 - Community News
   - [Deis Labs unveils SpiderLightning](https://github.com/deislabs/spiderlightning)
   - [Postgres compiled to WASM running in the browser](https://www.crunchydata.com/developers/playground/joins-in-postgres)
-  - [Wasm4 Game Jam has ended and voting is almost done](https://itch.io/jam/wasm4-v2)
-- Team pick
+  - [Wasm4 Game Jam has ended and entries are here](https://itch.io/jam/wasm4-v2/entries)
+- Highlight
   - Yielding executor crate
 - Team updates
-  - Channels intro & CLI Channel
-  - Apex near release
+  - Channels & CLI Channel
+  - Apex update
 - Wrap-up
 
 ## Previous streams
