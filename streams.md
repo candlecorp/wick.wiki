@@ -1,6 +1,6 @@
-# Community Streams
+# Community Calls/Streams
 
-Every other week we get together to talk WebAssembly, go over public RFCs, demo projects or new features, and more. You are welcome to join us as a viewer [in the Weekly Stream channel on our Discord server](https://discord.com/channels/909866379904167947/999703209968934962) or join us on Zoom to talk or share a demo (email jarrod@candle.dev for an invite).
+Every other week we get together to talk WebAssembly, go over public RFCs, demo projects or new features, and more. You are welcome to join to chat or share a demo (email jarrod@candle.dev for an invite).
 
 ## Next Agenda
 
