@@ -7,19 +7,19 @@ Every other week we get together to talk WebAssembly, go over public RFCs, demo 
 - Intro topic
 - Introductions
 - Community News
-  - [Deis Labs unveils SpiderLightning](https://github.com/deislabs/spiderlightning)
-  - [Postgres compiled to WASM running in the browser](https://www.crunchydata.com/developers/playground/joins-in-postgres)
-  - [Wasm4 Game Jam has ended and entries are here](https://itch.io/jam/wasm4-v2/entries)
+  - [The AssemblyScript team objects to WASI](https://www.assemblyscript.org/standards-objections.html)
+  - [Wasm I/O Conference Announced](https://twitter.com/wasm_io/status/1567479497611411456)
 - Highlight
-  - Yielding executor crate
+  - Rust: jaq
 - Team updates
-  - Wasmflow update: Channels & CLI Channel
-  - Apex update
-  - waPC update
+  - Wasmflow update: CLI Channel beta, manifest rework.
+  - Apex update: Roles -> Interfaces, `func`.
+  - waPC update: Migrating to apex codegen.
 - Wrap-up
 
 ## Previous streams
 
+- Aug 25 2022 [video](#todo)
 - Aug 18 2022 [video](#todo)
 - Aug 4 2022 [video](#todo)
 - Jul 28 2022 (no recording)
