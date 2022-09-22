@@ -18,9 +18,10 @@ Every other week we get together to talk WebAssembly, go over public RFCs, demo 
 
 ## Previous streams
 
+- Sept 8 2022 [video](#todo)
 - Aug 25 2022 [video](#todo)
 - Aug 18 2022 [video](#todo)
-- Aug 4 2022 [video](#todo)
+- Aug 4 2022 (no recording)
 - Jul 28 2022 (no recording)
 - Jul 21 2022 (no recording)
 - Jul 14 2022 (no recording)
