@@ -1,20 +1,19 @@
-# Community Calls/Streams
+# Practical WASM Stream/Videos
 
 Every other week we get together to talk WebAssembly, go over public RFCs, demo projects or new features, and more. You are welcome to join to chat or share a demo (email jarrod@candle.dev for an invite).
 
-## Next Agenda : 2022-09-08
+## Next Agenda : 2022-09-22
 
 - Intro topic
 - Introductions
 - Community News
-  - [The AssemblyScript team objects to WASI](https://www.assemblyscript.org/standards-objections.html)
-  - [Wasm I/O Conference Announced](https://twitter.com/wasm_io/status/1567479497611411456)
-- Highlight
-  - Rust: jaq
+  - [Wasmtime hits 1.0!](https://twitter.com/linclark/status/1572250685407731717
+  - [Figma acquired by Adobe](https://www.figma.com/blog/webassembly-cut-figmas-load-time-by-3x/)
+  - [Gamercade released](https://gamercade.io/blog/gamercade-0-1-0/)
+- Discussion: Middleware, ABIs, and the n-to-n problem.
 - Team updates
-  - Wasmflow update: CLI Channel beta, manifest rework.
-  - Apex update: Roles -> Interfaces, `func`.
-  - waPC update: Migrating to apex codegen.
+  - (next new thing): Reactive WebAssembly
+  - waPC update: New code generators using apex [@wapc/codegen](https://github.com/wapc/codegen)
 - Wrap-up
 
 ## Previous streams
