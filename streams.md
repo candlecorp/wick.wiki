@@ -7,7 +7,7 @@ Every other week we get together to talk WebAssembly, go over public RFCs, demo 
 - Intro topic
 - Introductions
 - Community News
-  - [Wasmtime hits 1.0!](https://twitter.com/linclark/status/1572250685407731717
+  - [Wasmtime hits 1.0!](https://twitter.com/linclark/status/1572250685407731717)
   - [Figma acquired by Adobe](https://www.figma.com/blog/webassembly-cut-figmas-load-time-by-3x/)
   - [Gamercade released](https://gamercade.io/blog/gamercade-0-1-0/)
 - Discussion: Middleware, ABIs, and the n-to-n problem.
