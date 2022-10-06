@@ -2,7 +2,7 @@
 
 Every other week we get together to talk WebAssembly, go over public RFCs, demo projects or new features, and more. You are welcome to join to chat or share a demo (email jarrod@candle.dev for an invite).
 
-## Next Agenda : 2022-09-22
+## Next Agenda : 2022-10-06
 
 - Intro topic
 - Introductions
