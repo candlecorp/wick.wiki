@@ -7,17 +7,17 @@ Every other week we get together to talk WebAssembly, go over public RFCs, demo 
 - Intro topic
 - Introductions
 - Community News
-  - WebAssembly Opinion Week
-    - [WebAssembly may be over hyped](https://devclass.com/2022/09/29/massive-web-tech-survey-shows-how-bad-habits-continue-and-webassembly-may-be-over-hyped/)
-    - [WebAssembly: The Future Looks Bright](https://chsrbrts.medium.com/webassembly-the-future-looks-bright-6c76a0afc621)
-    - [What’s Stopping WebAssembly from Widespread Adoption?](https://thenewstack.io/whats-stopping-webassembly-from-widespread-adoption/)
   - [Webrcade](https://github.com/webrcade/webrcade)
   - [Run WASM containers with crun](https://opensource.com/article/22/10/wasm-containers)
   - [Postgres WASM redux](https://supabase.com/blog/postgres-wasm)
   - [mod_wasm](https://wasmlabs.dev/articles/apache-mod-wasm/)
-- Discussion:TBD
+  - WebAssembly Opinion Week
+    - [WebAssembly may be over hyped](https://devclass.com/2022/09/29/massive-web-tech-survey-shows-how-bad-habits-continue-and-webassembly-may-be-over-hyped/)
+    - [WebAssembly: The Future Looks Bright](https://chsrbrts.medium.com/webassembly-the-future-looks-bright-6c76a0afc621)
+    - [What’s Stopping WebAssembly from Widespread Adoption?](https://thenewstack.io/whats-stopping-webassembly-from-widespread-adoption/)
+- Discussion: WebAssembly: Hype or Reality?
 - Team updates
-  - TBD
+  - wasmRS
 - Wrap-up
 
 ## Previous streams
