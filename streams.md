@@ -7,13 +7,17 @@ Every other week we get together to talk WebAssembly, go over public RFCs, demo 
 - Intro topic
 - Introductions
 - Community News
-  - [Wasmtime hits 1.0!](https://twitter.com/linclark/status/1572250685407731717)
-  - [Figma acquired by Adobe](https://www.figma.com/blog/webassembly-cut-figmas-load-time-by-3x/)
-  - [Gamercade released](https://gamercade.io/blog/gamercade-0-1-0/)
-- Discussion: Middleware, ABIs, and the n-to-n problem.
+  - WebAssembly Opinion Week
+    - [WebAssembly may be over hyped](https://devclass.com/2022/09/29/massive-web-tech-survey-shows-how-bad-habits-continue-and-webassembly-may-be-over-hyped/)
+    - [WebAssembly: The Future Looks Bright](https://chsrbrts.medium.com/webassembly-the-future-looks-bright-6c76a0afc621)
+    - [What’s Stopping WebAssembly from Widespread Adoption?](https://thenewstack.io/whats-stopping-webassembly-from-widespread-adoption/)
+  - [Webrcade](https://github.com/webrcade/webrcade)
+  - [Run WASM containers with crun](https://opensource.com/article/22/10/wasm-containers)
+  - [Postgres WASM redux](https://supabase.com/blog/postgres-wasm)
+  - [mod_wasm](https://wasmlabs.dev/articles/apache-mod-wasm/)
+- Discussion:TBD
 - Team updates
-  - (next new thing): Reactive WebAssembly
-  - waPC update: New code generators using apex [@wapc/codegen](https://github.com/wapc/codegen)
+  - TBD
 - Wrap-up
 
 ## Previous streams
