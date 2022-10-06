@@ -18,6 +18,7 @@ Every other week we get together to talk WebAssembly, go over public RFCs, demo 
 - Discussion: WebAssembly: Hype or Reality?
 - Team updates
   - wasmRS
+  - wasmflow update
 - Wrap-up
 
 ## Previous episodes
