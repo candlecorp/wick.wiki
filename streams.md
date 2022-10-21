@@ -2,23 +2,20 @@
 
 Every other week we get together to talk WebAssembly, go over public RFCs, demo projects or new features, and more. You are welcome to join to chat or share a demo (email jarrod@candle.dev for an invite).
 
-## Next Agenda : 2022-10-06
+## Next Agenda : 2022-10-21
 
 - Intro topic
 - Introductions
 - Community News
-  - [Webrcade](https://github.com/webrcade/webrcade)
-  - [Run WASM containers with crun](https://opensource.com/article/22/10/wasm-containers)
-  - [Postgres WASM redux](https://supabase.com/blog/postgres-wasm)
-  - [mod_wasm](https://wasmlabs.dev/articles/apache-mod-wasm/)
-  - WebAssembly Opinion Week
-    - [WebAssembly may be over hyped](https://devclass.com/2022/09/29/massive-web-tech-survey-shows-how-bad-habits-continue-and-webassembly-may-be-over-hyped/)
-    - [WebAssembly: The Future Looks Bright](https://chsrbrts.medium.com/webassembly-the-future-looks-bright-6c76a0afc621)
-    - [What’s Stopping WebAssembly from Widespread Adoption?](https://thenewstack.io/whats-stopping-webassembly-from-widespread-adoption/)
-- Discussion: WebAssembly: Hype or Reality?
+  - [WasmI/O CFP open](https://wasmio.tech)
+  - [What’s Up With WebAssembly: Compute’s Next Paradigm Shift](https://sapphireventures.com/blog/whats-up-with-webassembly-computes-next-paradigm-shift/)
+  - [AI/ML is the Killer App for WebAssembly](https://pivotnine.com/2022/10/21/ai-ml-is-the-killer-app-for-webassembly/)
+  - [Wasm Workers Server](https://twitter.com/vmwwasm/status/1582038482276339714) [github](https://github.com/vmware-labs/wasm-workers-server)
+- Discussion & Demo: Nanobus & wasmRS
 - Team updates
-  - wasmRS
-  - wasmflow update
+  - nanobus
+  - wasmrs
+  - I/Ota
 - Wrap-up
 
 ## Previous episodes
