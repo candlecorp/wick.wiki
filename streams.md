@@ -11,6 +11,7 @@ Every other week we get together to talk WebAssembly, go over public RFCs, demo 
   - [What’s Up With WebAssembly: Compute’s Next Paradigm Shift](https://sapphireventures.com/blog/whats-up-with-webassembly-computes-next-paradigm-shift/)
   - [AI/ML is the Killer App for WebAssembly](https://pivotnine.com/2022/10/21/ai-ml-is-the-killer-app-for-webassembly/)
   - [Wasm Workers Server](https://twitter.com/vmwwasm/status/1582038482276339714) ([github](https://github.com/vmware-labs/wasm-workers-server))
+  - [wapc wasmtime-provider 1.3.0](https://crates.io/crates/wasmtime-provider) release
 - Discussion & Demo: Nanobus & wasmRS
 - Team updates
   - nanobus
