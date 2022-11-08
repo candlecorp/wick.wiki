@@ -24,4 +24,4 @@ Every other week we get together to talk WebAssembly, go over public RFCs, demo 
 Past recordings:
 - [YT Playlist](https://www.youtube.com/playlist?list=PLN1CwEFWG-9mWx_UdTGiWJmpsxFkswCCl)
 - [Podcast RSS Feed](https://feeds.simplecast.com/MdibnElr)
-- Also available on all major podcast platforms.
+- Also available on all major podcast platforms like [Spotify](https://open.spotify.com/show/69lDWsxR8qdD1kof1hedE1?si=a28cfb7f9c2146a0)
