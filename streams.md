@@ -10,7 +10,7 @@ Intro Topic
 Community news
 - Kubecon
   - [Fermyon cloud](https://www.fermyon.com/cloud)
-  - [warg.io](https://warg.io) [Announcement video](https://static.sched.com/hosted_files/cloudnativewasmdayna22/46/Wasm%20Day%20-%20SIG-Registry%20Talk.pdf)
+  - [warg.io](https://warg.io) [Announcement slides](https://static.sched.com/hosted_files/cloudnativewasmdayna22/46/Wasm%20Day%20-%20SIG-Registry%20Talk.pdf)
   - [Docker + WASMEdge](https://siliconangle.com/2022/10/27/docker-ceo-provides-insight-webassembly-announcement-developers-kubecon/)
 - All things open
   - Practical WebAssembly w/ wasmRS - [slides](https://www.slideshare.net/JarrodOverson/practical-webassembly-with-apex-wasmrs-and-nanobus)
