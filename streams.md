@@ -9,6 +9,7 @@ Intro Topic
 - Your first conference
 Community news
 - Kubecon
+  - [The path to components](https://www.youtube.com/watch?v=phodPLY8zNE) by Luke Wagner
   - [Fermyon cloud](https://www.fermyon.com/cloud)
   - [warg.io](https://warg.io) [Announcement slides](https://static.sched.com/hosted_files/cloudnativewasmdayna22/46/Wasm%20Day%20-%20SIG-Registry%20Talk.pdf)
   - [Docker + WASMEdge](https://siliconangle.com/2022/10/27/docker-ceo-provides-insight-webassembly-announcement-developers-kubecon/)
