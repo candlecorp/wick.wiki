@@ -2,22 +2,19 @@
 
 Every other week we get together to talk WebAssembly, go over public RFCs, demo projects or new features, and more. You are welcome to join to chat or share a demo (email jarrod@candle.dev for an invite).
 
-## Next Agenda : 2022-11-08
+## Next Agenda : 2022-12-06
 
 - Introductions
 - Intro Topic
-  - Your first conference
+  - Best Comfort Food for Being Cold and Sick
 - Community news
-  - Awesome list: [Docker + WASM](https://github.com/collabnix/wasm-docker-better-together)
-  - Kubecon
-    - [The path to components](https://www.youtube.com/watch?v=phodPLY8zNE) by Luke Wagner
-    - [warg.io](https://warg.io) - [Announcement slides](https://static.sched.com/hosted_files/cloudnativewasmdayna22/46/Wasm%20Day%20-%20SIG-Registry%20Talk.pdf)
-    - [Fermyon cloud](https://www.fermyon.com/cloud)
-    - [Docker + WASMEdge](https://siliconangle.com/2022/10/27/docker-ceo-provides-insight-webassembly-announcement-developers-kubecon/)
-  - All things open
-    - Practical WebAssembly w/ wasmRS - [slides](https://www.slideshare.net/JarrodOverson/practical-webassembly-with-apex-wasmrs-and-nanobus)
+  - [TinyGo vs Rust vs AssemblyScript](https://ecostack.dev/posts/wasm-tinygo-vs-rust-vs-assemblyscript/)
+  - [Ruby on WASM](https://try.ruby-lang.org/playground/#code=puts+RUBY_DESCRIPTIONprint+%22hi%22&engine=cruby-3.2.0dev)
+  - [Wasmer takes WebAssembly libraries mainstream with WAI](https://wasmer.io/posts/wasmer-takes-webassembly-libraries-manistream-with-wai)
+  - [wasm-tools](https://github.com/bytecodealliance/wasm-tools) 
+  - [cargo component](https://github.com/bytecodealliance/cargo-component)
 - Discussion:
-  - Where are we on the hype curve?
+  - What *is* the Component Model?
 
 ## Previous episodes
 
