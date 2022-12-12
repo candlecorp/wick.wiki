@@ -11,10 +11,13 @@ Every other week we get together to talk WebAssembly, go over public RFCs, demo 
   - [TinyGo vs Rust vs AssemblyScript](https://ecostack.dev/posts/wasm-tinygo-vs-rust-vs-assemblyscript/)
   - [Ruby on WASM](https://try.ruby-lang.org/playground/#code=puts+RUBY_DESCRIPTIONprint+%22hi%22&engine=cruby-3.2.0dev)
   - [Wasmer takes WebAssembly libraries mainstream with WAI](https://wasmer.io/posts/wasmer-takes-webassembly-libraries-manistream-with-wai)
-  - [wasm-tools](https://github.com/bytecodealliance/wasm-tools) 
-  - [cargo component](https://github.com/bytecodealliance/cargo-component)
 - Discussion:
   - What *is* the Component Model?
+  - [Component Model High Level Design Choices](https://github.com/WebAssembly/component-model/blob/main/design/high-level/Choices.md)
+  - [Module linking](https://github.com/WebAssembly/module-linking/blob/main/proposals/module-linking/Explainer.md)
+  - [wit-bindgen](https://github.com/bytecodealliance/wit-bindgen)
+  - [wasm-tools](https://github.com/bytecodealliance/wasm-tools) 
+  - [cargo component](https://github.com/bytecodealliance/cargo-component)
 
 ## Previous episodes
 
