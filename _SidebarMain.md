@@ -1,5 +1,4 @@
 <a href="Home">Home</a>
-<br />
 <details>
     <summary>Getting Started</summary>
     <ul>
@@ -7,7 +6,6 @@
         <li><a href="Configuration">Configuration</a></li>
     </ul>
 </details>
-<br />
 <details>
     <summary>Contributing</summary>
     <ul>
@@ -16,5 +14,4 @@
         <li><a href="Project-Structure">Project Structure</a></li>
     </ul>
 </details>
-<br />
 <a href="Podcast">Podcast</a>
