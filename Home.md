@@ -1,3 +1,3 @@
-Welcome to the Wasmflow wiki!
+Welcome to the Wick wiki!
 
 - [[Community Streams|streams]]
