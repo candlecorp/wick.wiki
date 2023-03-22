@@ -1,9 +1,30 @@
-Welcome to the Wick Wiki!
+# Welcome to the Wick Framework Wiki
 
-Wick is a revolutionary software development framework designed to transform the way you build applications. With Wick, code is disconnected from upstream and downstream resources, making it infinitely reusable. Your code can now run seamlessly on both the server and the client.
+Wick is a **revolutionary software development framework** designed for the modern era of application development. It brings a new level of **reusability, security, and scalability** to your projects, enabling you to build applications that can run on both server and client sides seamlessly.
 
-Wick provides a secure, sandboxed environment for each function, making modern code security solutions unnecessary and ensuring that third-party precompiled code can be run without any risk of data exfiltration.
+## Key Benefits of Wick
 
-In this wiki, you'll find comprehensive documentation, guides, and resources to help you get started with Wick and unlock its full potential. Explore the sections to learn about the core concepts, follow step-by-step tutorials, and discover best practices for building scalable and secure applications using Wick.
+1. **Security**: Wick uses WebAssembly to sandbox all dependencies, providing a secure environment for applications by restricting functionality to CPU only by default and isolating memory per transaction. Run third-party precompiled code securely without risking data exfiltration.
+2. **Composability**: Connect Wick components together with a manifest, allowing for easy swapping of dependencies and efficient application building.
+3. **Productivity**: With standardized interfaces, complex integrations become a thing of the past, making it easier to develop and maintain your applications.
+4. **Testability**: Wick's test runner enables rapid unit testing on the command line, streamlining the testing process.
+5. **Maintainability**: Wick allows you to scale and adapt your application independently, easily turning parts into microservices or worker instances.
+6. **Versatility**: Wick allows you to run the same code on both server and client sides, reducing development time and effort while maintaining consistency across your application.
 
-Join the Wick community, contribute to the project, and revolutionize the way software is developed and distributed!
+## Explore the Wick Wiki
+
+Dive deeper into the Wick Framework by exploring the following sections:
+
+- [Introduction](Introduction)
+- [Getting Started](Getting-Started)
+- [Core Concepts](Core-Concepts)
+- [Tutorials](Tutorials)
+- [API Reference](Api-Reference)
+- [Examples](Examples)
+- [FAQs](FAQs)
+- [Troubleshooting](Troubleshooting)
+- [Contributing](Contributing)
+- [Community](Community)
+- [License](License)
+
+We're excited to have you join the Wick community and look forward to seeing the amazing applications you'll create with the Wick Framework!
