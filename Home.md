@@ -17,6 +17,7 @@ Wick offers numerous advantages to developers, including:
 3. Productivity: Wick normalizes the interfaces in and out of WebAssembly, simplifying complex integrations and allowing developers to swap dependencies with minimal effort.
 4. Testability: Wick's test runner enables developers to run unit tests rapidly on the command line without the need for complex integrations.
 5. Maintainability: Wick allows for seamless scaling and modification of applications, as any part can be turned into a microservice, worker, or other component without rebuilding.
+6. Versatility: Wick allows you to run the same code on both server and client sides, reducing development time and effort while maintaining consistency across your application.
 
 ## What Can Wick Build?
 Wick is an opinionated runtime that enables developers to create applications that can run as web servers, microservices, workers, CLI apps, or on the client without any changes. With security, reusability, and composability at its core, Wick is poised to change the landscape of application development and provide a robust platform for developers to build valuable software.
