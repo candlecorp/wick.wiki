@@ -21,4 +21,4 @@ Wick offers numerous advantages to developers, including:
 6. Versatility: Wick allows you to run the same code on both server and client sides, reducing development time and effort while maintaining consistency across your application.
 
 ## What Can Wick Build?
-Wick is an opinionated runtime that enables developers to create applications that can run as web servers, microservices, workers, CLI apps, or on the client without any changes. With security, reusability, and composability at its core, Wick is poised to change the landscape of application development and provide a robust platform for developers to build valuable software.
+Wick is a versatile and opinionated runtime designed to support a wide range of application types. With Wick, developers can effortlessly build web servers, microservices, background workers, command-line applications, or client-side applications using the same framework. Built on the principles of security, reusability, and composability, Wick aims to revolutionize the application development landscape, providing a robust and flexible platform for developers to create valuable software across various domains.
