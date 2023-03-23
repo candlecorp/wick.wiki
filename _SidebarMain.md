@@ -6,7 +6,6 @@
 - [Tutorials](Tutorials)
 - [API Reference](Api-Reference)
 - [Examples](Examples)
-- [FAQs](FAQs)
 - [Troubleshooting](Troubleshooting)
 - [Contributing](Contributing)
 - [Community](Community)
