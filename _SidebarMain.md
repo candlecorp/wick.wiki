@@ -9,4 +9,3 @@
 - [Troubleshooting](Troubleshooting)
 - [Contributing](Contributing)
 - [Community](Community)
-- [License](License)
