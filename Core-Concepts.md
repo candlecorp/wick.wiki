@@ -7,7 +7,7 @@ In Wick, applications are composed by defining components and their relationship
 ### Components
 Components are the building blocks of a Wick application. They are modular, reusable pieces of code that can be combined and orchestrated to create complex applications. Components in Wick are WebAssembly modules that can be invoked based on the requirements of the application.
 
-### Configuration
+### Configuration (wick.yaml)
 The configuration file (YAML) is where developers define the components and their relationships. It specifies which components to use, how they should be connected, and any necessary configurations for the components to function properly. The configuration-driven approach enables developers to easily modify and extend applications by simply updating the configuration file.
 
 ### Component Invocation
