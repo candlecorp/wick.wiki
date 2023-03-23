@@ -2,6 +2,7 @@
 - [Introduction](Introduction)
 - [Getting Started](Getting-Started)
 - [Core Concepts](Core-Concepts)
+- [Streaming](Streaming)
 - [Tutorials](Tutorials)
 - [API Reference](Api-Reference)
 - [Examples](Examples)
