@@ -23,6 +23,3 @@ curl https://ps.wick.run -OutFile setup-wick.ps1; .\setup-wick.ps1 -ReleaseVersi
 
 ## Manual Install
 You can build using the [Manual Install](https://github.com/candlecorp/wick#manual-install) instructions from the main repository.
-
-## Demo Wick App Walkthrough
-<Coming Soon>
