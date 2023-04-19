@@ -2,7 +2,7 @@
 
 In this tutorial we'll be making a template renderer component in Rust.
 
-The `wick` repository includes templates in the `templates/` folder with templates in the common `liquid` template format. Use a tool like `cargo generate` to easily pull, render, and setup new components.
+The `wick` repository includes templates in the `templates/` folder with templates in the common `liquid` template format. Use `cargo generate` (`cargo install cargo-generate`) to easily pull, render, and setup new components.
 
 ```
 $ cargo generate candlecorp/wick templates/rust --name jinja
